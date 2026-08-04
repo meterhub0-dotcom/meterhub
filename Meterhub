@@ -1,0 +1,29 @@
+meterhub/
+│
+├── admin/
+├── assets/
+│   ├── css/
+│   ├── js/
+│   ├── images/
+│   └── uploads/
+├── config/
+├── database/
+├── includes/
+├── templates/
+├── customer/
+├── api/
+├── vendor/
+│
+├── index.php
+├── products.php
+├── product.php
+├── cart.php
+├── checkout.php
+├── login.php
+├── register.php
+├── profile.php
+├── contact.php
+├── about.php
+├── .htaccess
+├── README.md
+└── composer.json
